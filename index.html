@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Felipe Dias | Maker & Robótica</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">
+            <a href="#hero">
+                <img src="Photos/minha_logo.png" alt="Logo Felipe Dias" class="nav-logo-img">
+            </a>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#hero">Início</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#projetos">Projetos</a></li>
+            <li><a href="#contato">Contato</a></li>
+        </ul>
+        <div class="hamburger">
+            <div class="bar"></div>
+            <div class="bar"></div>
+            <div class="bar"></div>
+        </div>
+    </nav>
+
+    <header id="hero">
+        <div class="hero-content animate">
+            <h1>Olá, eu sou <span class="highlight">Felipe Dias</span></h1>
+            <h2 class="typing-text"></h2>
+            <a href="#projetos" class="btn-primary">Ver meu trabalho</a>
+        </div>
+    </header>
+
+    <section id="sobre" class="section-padding">
+        <div class="container animate">
+            <h2 class="section-title">Um pouco sobre mim...</h2>
+            
+            <div class="about-content">
+                
+                <div class="about-img-wrapper">
+                    <img src="Photos/foto_minha.png" alt="Foto de Felipe Dias">
+                </div>
+
+                <div class="about-text-column">
+                    <div class="about-text">
+                        <p>Olá, muito prazer! Me chamo Felipe e nesse site venho mostrar um pouco dos meus projetos realizados!</p>
+                        <p>Todos voltados para a Programação, robótica e tecnologias educacionais, além do desenvolvimento da cultura Maker e em metodologias ativas STEAM.</p>
+                        <p>Atualmente estou como estagiário Maker no <strong>SESI-SP</strong>, atuando na interseção entre educação e tecnologia.</p>
+                        <p>Auxiliando desde a sala de aula até como mentor de equipes de competição (FLL e OBR), além da atuação na responsabilidade de manter, operar máquinas e realizar manutenções no Espaço Maker.</p>
+                    </div>
+
+                    <div class="skills-area">
+                        <h3>Hard Skills</h3>
+                        <div class="skills-grid">
+                            <span class="skill-tag">C++ (Arduino)</span>
+                            <span class="skill-tag">Python / MicroPython</span>
+                            <span class="skill-tag">Impressão 3D & Modelagem 3D</span>
+                            <span class="skill-tag">Modelagem 2D & Corte a Laser</span>
+                            <span class="skill-tag">Fresadora CNC</span>
+                            <span class="skill-tag">Eletrônica & Soldagem</span>
+                            <span class="skill-tag">Lego EV3 & Spike</span>
+                            <span class="skill-tag">TinkerCad & Inventor</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="projetos" class="section-padding bg-darker">
+        <div class="container">
+            <h2 class="section-title animate">Projetos Realizados</h2>
+            <div class="projects-grid">
+                
+                <div class="project-card animate delay-1" onclick="openModal(0)">
+                    <div class="card-image">
+                        <img src="Photos/inovamind.jpg" alt="Robô OBR">
+                        <div class="card-overlay">
+                            <h3>Mentoria OBR Resgate 2025</h3>
+                            <p>Clique para ver detalhes</p>
+                            <div class="card-techs">
+                                <small>C++</small> <small>Arduino</small> <small>Modelagem 3D</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card animate delay-2" onclick="openModal(1)">
+                    <div class="card-image">
+                         <img src="Photos/17lbqw2qll4wpq.jpg" alt="Peças CNC">
+                        <div class="card-overlay">
+                            <h3>Jogo Tabuleiro (Fresadora CNC)</h3>
+                            <p>Clique para ver detalhes</p>
+                            <div class="card-techs">
+                                <small>CNC</small> <small>Inkscape</small> <small>Modelagem 3D</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card animate delay-3" onclick="openModal(2)">
+                    <div class="card-image">
+                         <img src="Photos/capa_NG.jpg" alt="Equipe FLL">
+                        <div class="card-overlay">
+                            <h3>Mentoria FLL</h3>
+                            <p>Clique para ver detalhes</p>
+                            <div class="card-techs">
+                                <small>Pesquisa</small> <small>LEGO Spike</small> <small>Mentoria</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card animate delay-1" onclick="openModal(3)">
+                    <div class="card-image">
+                        <img src="Photos/57kbwlXwiekXVc.jpg" alt="Projeto Eixo Oscar">
+                        <div class="card-overlay">
+                            <h3>Projeto Cinema - Oscar</h3>
+                            <p>Clique para ver detalhes</p>
+                            <div class="card-techs">
+                                <small>Modelagem 3D</small> <small>Impressão 3D</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card animate delay-2" onclick="openModal(4)">
+                    <div class="card-image">
+                        <img src="Photos/MI_zVQeVI0Bke4.jpg" alt="Quebra Cabeça dos Estados">
+                        <div class="card-overlay">
+                            <h3>Quebra Cabeça Mapa Brasil</h3>
+                            <p>Clique para ver detalhes</p>
+                            <div class="card-techs">
+                                <small>Modelagem 2D</small> <small>Corte a Laser</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card animate delay-3" onclick="openModal(5)">
+                    <div class="card-image">
+                        <img src="Photos/IMG_7566.jpg" alt="Peças Temáticas">
+                        <div class="card-overlay">
+                            <h3>Peças Temáticas Regiões</h3>
+                            <p>Clique para ver detalhes</p>
+                            <div class="card-techs">
+                                <small>Figma</small> <small>Pintura</small> <small>Laser</small>
+                            </div>
+                        </div>
+                    </div>
+                </div> 
+
+                <div class="project-card animate delay-1" onclick="openModal(6)">
+                    <div class="card-image">
+                        <img src="Photos/IMG_0340.jpg" alt="Relogio 3D">
+                        <div class="card-overlay">
+                            <h3>Relógios 3D</h3>
+                            <p>Clique para ver detalhes</p>
+                            <div class="card-techs">
+                                <small>Modelagem 3D</small> <small>Tinkercad</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card animate delay-1" onclick="openModal(7)">
+                    <div class="card-image">
+                        <img src="Photos/IMG_0580.jpg" alt="Trofeus Batalha de Robos">
+                        <div class="card-overlay">
+                            <h3>Troféus Batalha de Robôs</h3>
+                            <p>Clique para ver detalhes</p>
+                            <div class="card-techs">
+                                <small>Modelagem 2D</small> <small>Corte a Laser</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card animate delay-1" onclick="openModal(8)">
+                    <div class="card-image">
+                        <img src="Photos/IMG_0969.jpg" alt="Saber em Ação">
+                        <div class="card-overlay">
+                            <h3>Saber em Ação</h3>
+                            <p>Clique para ver detalhes</p>
+                            <div class="card-techs">
+                                <small>Modelagem 2D</small> <small>Corte a Laser</small> <small>Maker Case</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+    </section>
+
+    <footer id="contato">
+        <div class="container animate">
+            <h2>Vamos construir algo juntos?</h2>
+            <p>Entre em contato para parcerias e oportunidades.</p>
+            
+            <div class="footer-contact-box">
+                <a href="https://www.linkedin.com/in/felipediasmaker/" target="_blank" class="btn-primary" style="margin-top: 0;">
+                    Conectar no LinkedIn
+                </a>
+
+                <div class="divider"></div>
+
+                <div class="email-display">
+                    felipediasonline@gmail.com
+                </div>
+            </div>
+
+            <p class="copyright">© 2026 Felipe Dias</p>
+        </div>
+    </footer>
+
+    <div id="project-modal" class="modal">
+        <span class="close-btn" onclick="closeModal()">&times;</span>
+        
+        <div class="modal-content">
+            <div class="modal-hero" id="modal-hero-img"></div>
+            
+            <div class="modal-body">
+                <div class="modal-info-card">
+                    <h2 id="modal-title">Título do Projeto</h2>
+                    <div class="modal-tags" id="modal-tags"></div>
+                    <p id="modal-description">Descrição completa...</p>
+                </div>
+                
+                <h3 class="gallery-title">Galeria</h3>
+                <div class="modal-gallery-grid" id="modal-gallery">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
